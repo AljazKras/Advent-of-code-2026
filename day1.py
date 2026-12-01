@@ -8,4 +8,5 @@ number,value = np.unique(data, return_counts=True)
 
 idx = np.argsort(value)
 
-print(np.prod(number[idx][-3:]))
+
+print(f"Most common: {np.prod(number[idx][-3:])}, least common: {np.prod(number[idx][:3])}")
